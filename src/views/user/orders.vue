@@ -195,7 +195,7 @@ const loadOrders = async () => {
 
     console.log('Loading orders for:', maKH);
     
-    const response = await fetch(`https://localhost:7283/api/HoaDon/HistoryByKhachHang/${maKH}`);
+    const response = await fetch(`https://kltn-l679.onrender.com/api/HoaDon/HistoryByKhachHang/${maKH}`);
     const result = await response.json();
     
     console.log('Orders result:', result);
@@ -220,7 +220,7 @@ const viewOrderDetail = async (maHD) => {
   orderDetail.value = null;
 
   try {
-    const response = await fetch(`https://localhost:7283/api/HoaDon/ChiTiet/Summary/${maHD}`);
+    const response = await fetch(`https://kltn-l679.onrender.com/api/HoaDon/ChiTiet/Summary/${maHD}`);
     const result = await response.json();
     
     console.log('Order detail result:', result);
@@ -250,7 +250,7 @@ const sendInvoiceToEmail = async () => {
   sendingEmail.value = true;
 
   try {
-    const response = await fetch(`https://localhost:7283/api/HoaDon/SendToCustomer/${maHD}`, {
+    const response = await fetch(`https://kltn-l679.onrender.com/api/HoaDon/SendToCustomer/${maHD}`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -278,7 +278,7 @@ const sendOrderEmail = async (maHD) => {
   sendingEmailMap.value[maHD] = true;
 
   try {
-    const response = await fetch(`https://localhost:7283/api/HoaDon/SendToCustomer/${maHD}`, {
+    const response = await fetch(`https://kltn-l679.onrender.com/api/HoaDon/SendToCustomer/${maHD}`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

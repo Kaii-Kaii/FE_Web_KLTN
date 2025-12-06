@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Tạo axios instance với base URL của API backend
 const instance = axios.create({
-  baseURL: 'https://localhost:7283/api', // Thay đổi URL này theo cấu hình của bạn
+  baseURL: 'https://kltn-l679.onrender.com/api', // Thay đổi URL này theo cấu hình của bạn
   timeout: 30000,
   // Remove default Content-Type to let axios set it based on data type
 });
